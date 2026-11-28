@@ -1,3 +1,7 @@
+**v2.49 (2026-11-28)**
+- Added: View and copy the last 250 debug messages from the addon settings, even after a reload or logout
+- Requires Arcane Wizard: Library revision 9 or later
+
 **v2.48 (2026-11-25)**
 - Added: In-game help answers common questions and explains each chat command. Open it from the addon settings or type the addon's slash command followed by 'help'
 - Updated: deDE, enUS, ruRU localizations
