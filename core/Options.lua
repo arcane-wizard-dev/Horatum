@@ -88,6 +88,9 @@ function Options:Initialize()
 		}
 	})
 
+	-- Debug History
+	AWL.Settings:AddDebugHistoryButton(layout, addonName)
+
 	layout:AddInitializer(CreateSettingsListSectionHeaderInitializer(L["options.combat-time-tracker"]))
 
 	-- Scale
