@@ -1,3 +1,6 @@
+**v2.51 (2026-12-07)**
+- Changed: Chat commands now ignore capitalization
+
 **v2.50 (2026-12-02)**
 - Removed: TOC version for patch 12.1.5 [retail]
 
