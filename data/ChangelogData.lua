@@ -12,6 +12,14 @@ HRT.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: More questions and answers in the in-game help window",
+			"Updated: deDE, enUS, ruRU localizations"
+		}
+	},
+	{
+		version = "v2.51",
+		date = "2026-12-07",
+		entries = {
 			"Changed: Chat commands now ignore capitalization"
 		}
 	},
@@ -77,14 +85,6 @@ HRT.CHANGELOG = {
 		entries = {
 			"Changed: The Basic debug level now shows important messages, while Advanced also includes technical details",
 			"Updated: deDE, enUS, ruRU localizations"
-		}
-	},
-	{
-		version = "v2.42",
-		date = "2026-11-05",
-		entries = {
-			"Changed: Debug messages are now converted and formatted only when debug mode is enabled",
-			"Requires Arcane Wizard: Library revision 4 or later"
 		}
 	}
 	-- END GENERATED CHANGELOG
