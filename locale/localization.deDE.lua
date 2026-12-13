@@ -14,6 +14,14 @@ L["help.faq.encounter-start.question"] = "Warum startet die Kampfzeitanzeige bei
 L["help.faq.encounter-start.answer"] = "Die Zeitmessung beginnt, sobald das Spiel den Beginn eines unterstützten Bosskampfs meldet. Gewöhnliche Kämpfe gegen andere Gegner lösen keine Messung aus."
 L["help.faq.reset-display.question"] = "Löscht „Anzeige zurücksetzen“ auch die Bestzeit?"
 L["help.faq.reset-display.answer"] = "Nein. Die Schaltfläche setzt die angezeigte Zeit auf null und zeigt wieder „Warten auf Kampfbeginn…“ an. Gespeicherte Bestzeiten, Siege und Niederlagen bleiben erhalten."
+L["help.faq.bar-colors.question"] = "Was bedeuten die Farben des Zeitbalkens?"
+L["help.faq.bar-colors.answer"] = "Ein blauer Balken bedeutet, dass noch keine Bestzeit vorliegt. Ein grüner Balken zeigt die verbleibende Zeit bis zur bisherigen Bestzeit. Sobald diese Zeit erreicht ist, wird der Balken rot."
+L["help.faq.difficulty.question"] = "Werden Bestzeiten für jeden Schwierigkeitsgrad getrennt gespeichert?"
+L["help.faq.difficulty.answer"] = "Ja. Horatum speichert Bestzeiten, Siege und Niederlagen für jeden Boss und Schwierigkeitsgrad getrennt."
+L["help.faq.character-stats.question"] = "Gelten die aufgezeichneten Ergebnisse für alle Charaktere?"
+L["help.faq.character-stats.answer"] = "Nein. Jeder Charakter hat eine eigene Kampfstatistik. Auch bei Verwendung des Accountprofils bleiben die Ergebnisse getrennt."
+L["help.faq.chat-notifications.question"] = "Werden Kämpfe auch bei deaktivierten Chatbenachrichtigungen aufgezeichnet?"
+L["help.faq.chat-notifications.answer"] = "Ja. Die Einstellung betrifft nur die Ausgabe im Chat. Horatum misst weiterhin die Kampfzeit und speichert das Ergebnis."
 
 -- Options
 

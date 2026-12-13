@@ -44,8 +44,12 @@ function Utils.OpenHelp()
 	AWL.Frames:OpenSlashHelp(addonName, {SLASH_Horatum1, SLASH_Horatum2}, {
 		{name = "tracker", description = L["help.tracker"]}
 	}, {
-		{question = L["help.faq.encounter-start.question"], answer = L["help.faq.encounter-start.answer"]},
-		{question = L["help.faq.reset-display.question"], answer = L["help.faq.reset-display.answer"]}
+		{id = "HRT-001", question = L["help.faq.encounter-start.question"], answer = L["help.faq.encounter-start.answer"]},
+		{id = "HRT-002", question = L["help.faq.reset-display.question"], answer = L["help.faq.reset-display.answer"]},
+		{id = "HRT-003", question = L["help.faq.bar-colors.question"], answer = L["help.faq.bar-colors.answer"]},
+		{id = "HRT-004", question = L["help.faq.difficulty.question"], answer = L["help.faq.difficulty.answer"]},
+		{id = "HRT-005", question = L["help.faq.character-stats.question"], answer = L["help.faq.character-stats.answer"]},
+		{id = "HRT-006", question = L["help.faq.chat-notifications.question"], answer = L["help.faq.chat-notifications.answer"]}
 	})
 end
 

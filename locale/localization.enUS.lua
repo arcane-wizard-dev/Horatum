@@ -22,6 +22,14 @@ L["help.faq.encounter-start.question"] = "Why does the combat timer start for so
 L["help.faq.encounter-start.answer"] = "Horatum starts the timer when the game reports the start of a supported boss encounter. Ordinary fights do not trigger the timer."
 L["help.faq.reset-display.question"] = "Does \"Reset Display\" also clear the best time?"
 L["help.faq.reset-display.answer"] = "No. The button sets the timer to zero and shows \"Waiting for combat to begin…\" again. Recorded best times, victories, and wipes are kept."
+L["help.faq.bar-colors.question"] = "What do the colors of the time bar mean?"
+L["help.faq.bar-colors.answer"] = "Blue means no best time has been recorded yet. Green shows the time remaining to beat the current record. The bar turns red when the timer reaches that record."
+L["help.faq.difficulty.question"] = "Are best times recorded separately for each difficulty?"
+L["help.faq.difficulty.answer"] = "Yes. Horatum tracks best times, victories, and wipes separately for each boss and difficulty."
+L["help.faq.character-stats.question"] = "Are combat results shared across characters?"
+L["help.faq.character-stats.answer"] = "No. Each character has separate combat statistics, even when several characters use the account profile."
+L["help.faq.chat-notifications.question"] = "Does Horatum still record fights when chat notifications are disabled?"
+L["help.faq.chat-notifications.answer"] = "Yes. The setting only controls chat messages. Horatum continues to time each fight and record the result."
 
 -- Options
 
