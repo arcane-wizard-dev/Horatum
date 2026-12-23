@@ -1,3 +1,6 @@
+**v2.54 (2026-12-23)**
+- Added: TOC version for patch 1.60.2 [forever]
+
 **v2.53 (2026-12-17)**
 - Added: TOC version for patch 12.2.0 [retail]
 
