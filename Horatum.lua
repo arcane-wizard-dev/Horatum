@@ -36,6 +36,12 @@ local function SlashCommand(msg)
 		AWL.Frames:OpenChangelog(addonName, HRT.CHANGELOG)
 	elseif command == "tracker" then
 		CombatTimeTracker:Show()
+	elseif command == "log" then
+		AWL.Frames:OpenDebugHistory(addonName)
+	elseif command == "version" then
+		Addon:PrintVersion()
+	elseif command == "profile" then
+		Addon:PrintActiveProfile()
 	elseif command == "help" then
 		Utils.OpenHelp()
 	else

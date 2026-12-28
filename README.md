@@ -43,6 +43,9 @@ To manage the addon, type the following commands in chat and press Enter:
 * Type `/hrt` or `/horatum` to access the addon options menu.
 * Type `/hrt help` or `/horatum help` to see the available chat commands and answers to frequently asked questions.
 * Type `/hrt changelog` or `/horatum changelog` to open the changelog.
+* Type `/hrt log` or `/horatum log` to open the debug history.
+* Type `/hrt version` or `/horatum version` to see the addon, library, and game versions in chat.
+* Type `/hrt profile` or `/horatum profile` to see whether the current character uses the account profile or a character profile.
 * Type `/hrt tracker` or `/horatum tracker` to manually display the Combat Time Tracker.
 
 ## Bugs & Feedback
