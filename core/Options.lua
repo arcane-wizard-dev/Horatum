@@ -16,28 +16,6 @@ local Options = HRT.Modules.Options
 local CombatTimeTracker = HRT.Modules.CombatTimeTracker
 local Utils = HRT.Modules.Utils
 
--- Variables
-local minimapButtonProxy = setmetatable({}, {
-	__index = function(_, key)
-		if key == "hide" then
-			return not HRT.Settings.general["minimap-button"]["hide"]
-		end
-	end,
-	__newindex = function(_, key, value)
-		if key ~= "hide" then
-			return
-		end
-
-		HRT.Settings.general["minimap-button"]["hide"] = not value
-
-		if value then
-			Utils.minimapButton:Show(addonName)
-		else
-			Utils.minimapButton:Hide(addonName)
-		end
-	end,
-})
-
 ------------------------
 --- Module Functions ---
 ------------------------
@@ -61,7 +39,7 @@ function Options:Initialize()
 
 	-- Minimap Button
 	AWL.Settings:AddCheckbox(category, {
-		variableTable	= minimapButtonProxy,
+		variableTable	= Addon:CreateMinimapButtonProxy(HRT.Settings.general["minimap-button"], Utils.minimapButton),
 		settingKey		= addonName .. "_hide",
 		variableName	= "hide",
 		name			= L["options.general.minimap-button.name"],
