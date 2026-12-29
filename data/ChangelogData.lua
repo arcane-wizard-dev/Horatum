@@ -12,6 +12,14 @@ HRT.CHANGELOG = {
 		version = version,
 		date = buildDate ~= "" and buildDate or nil,
 		entries = {
+			"Added: Chat commands to open the debug history (log), show version information (version), and check the active profile (profile)",
+			"Requires Arcane Wizard: Library revision 11 or later"
+		}
+	},
+	{
+		version = "v2.54",
+		date = "2026-12-23",
+		entries = {
 			"Added: TOC version for patch 1.60.2 [forever]"
 		}
 	},
@@ -75,15 +83,6 @@ HRT.CHANGELOG = {
 		entries = {
 			"Changed: Reduced repeated calculations, time formatting, and display updates in the combat timer",
 			"Minor code adjustments"
-		}
-	},
-	{
-		version = "v2.45",
-		date = "2026-11-10",
-		entries = {
-			"Changed: Reworked the options menu to prevent errors in Blizzard's settings and added a button to restore default values",
-			"Removed: Addon options from Blizzard's settings search",
-			"Requires Arcane Wizard: Library revision 5 or later"
 		}
 	}
 	-- END GENERATED CHANGELOG
